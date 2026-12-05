@@ -242,8 +242,9 @@ pipeline) and depend on intermediate datasets produced by the SNGFinder pipeline
 
 If you use SNGFinder, the classifier or the derived tables, please cite:
 
-Liu G, Li K, Shao Y, Kong L, Zhang L. A systematic dissection of new-gene origination, turnover and function across the AA-genome Oryza species. *Nucleic Acids
-Research* (submitted).
+Liu G, Li K, Shao Y, Kong L, Zhang L. A systematic dissection of new-gene
+origination, turnover and function across the AA-genome Oryza species.
+Manuscript in preparation for submission to *PNAS*.
 
 The Table S6 input bundle and the regenerated intermediate tables are archived
 at Zenodo: https://doi.org/10.5281/zenodo.24130664
