@@ -242,8 +242,8 @@ pipeline) and depend on intermediate datasets produced by the SNGFinder pipeline
 
 If you use SNGFinder, the classifier or the derived tables, please cite:
 
-Liu G, Li K, Shao Y, Kong L, Zhang L. A shared framework revises how new-gene
-origins are counted in rice, flies and humans.
+Liu G, Li K, Shao Y, Kong L, Zhang L. A systematic dissection of new-gene
+origination, turnover and function across the AA-genome Oryza species.
 Manuscript in preparation for submission to *Molecular Biology and Evolution*.
 
 The Table S6 input bundle and the regenerated intermediate tables are archived
