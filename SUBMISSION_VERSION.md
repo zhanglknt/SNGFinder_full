@@ -1,16 +1,15 @@
 # Submission version
 
-- Manuscript: "A systematic dissection of new-gene origination, turnover and
-  function across the AA-genome Oryza species"
-- Target journal / type: **PNAS, Research Report**
+- Manuscript: "A shared framework revises how new-gene origins are counted in rice, flies and humans"
+- Target journal / type: **Molecular Biology and Evolution, Discoveries**
 - Manuscript status: in preparation for submission (December 2026)
-- Manuscript version: **PNAS v1** (2026-12-05)
+- Manuscript version: **MBE v1** (2026-12-15)
 - Analysis code snapshot: v9.17 (commit `1a9d98f`, branch `main`); the analysis
   code and classifier assets are unchanged since that commit.
 - Supplementary material in the current manuscript: Supplementary Tables
   **S1-S25**; Supplementary Figures **S1-S19** (separate SI Figures document);
   Supplementary Figures **S20-S22** (figure legends and figures in the
-  SI Appendix document); main-text Figures 1-4.
+  Supplementary Material document); main-text Figures 1-4.
 - Canonical repository: https://github.com/zhanglknt/SNGFinder_full
 - Zenodo code archive: draft 24489165 (unpublished, no DOI)
 
